@@ -5,9 +5,9 @@ import yfinance as yf
 
 TICKERS = [
     "NVDA", "MSFT", "GOOGL", "AAPL", "AMZN", "META", "AVGO", "TSM", "ASML",
-    "AMD", "MU", "TSLA", "PLTR", "ORCL", "NFLX", "LLY", "V", "COST"
+    "AMD", "MU", "TSLA", "PLTR", "ORCL", "NFLX", "ANT" , "SPCX" ,
+    "CRWD", "PANW", "NOW", "SNOW", "DDOG"
 ]
-
 fx_cache = {}
 
 def get_fx_rate(from_ccy: str, to_ccy: str = "USD") -> float:
