@@ -13,7 +13,9 @@
       "debt": 38.71,
       "shares": 24.0,
       "beta": 2.32,
-      "sbc": 6.39
+      "sbc": 6.39,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "MSFT": {
       "price": 461.84,
@@ -24,7 +26,9 @@
       "debt": 133.93,
       "shares": 7.426,
       "beta": 1.06,
-      "sbc": 12.4
+      "sbc": 12.4,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "GOOGL": {
       "price": 285.55,
@@ -33,9 +37,11 @@
       "revenue": 471.1,
       "cash": 265.1,
       "debt": 150.33,
-      "shares": 5.888,
+      "shares": 12.294,
       "beta": 1.2,
-      "sbc": 24.95
+      "sbc": 24.95,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "AAPL": {
       "price": 343.4,
@@ -46,7 +52,9 @@
       "debt": 94.48,
       "shares": 14.532,
       "beta": 1.07,
-      "sbc": 13.79
+      "sbc": 13.79,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "AMZN": {
       "price": 273.99,
@@ -57,7 +65,9 @@
       "debt": 304.84,
       "shares": 10.813,
       "beta": 1.46,
-      "sbc": 19.47
+      "sbc": 19.47,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "META": {
       "price": 722.07,
@@ -66,9 +76,11 @@
       "revenue": 241.61,
       "cash": 82.45,
       "debt": 114.84,
-      "shares": 2.214,
+      "shares": 2.556,
       "beta": 1.26,
-      "sbc": 20.43
+      "sbc": 20.43,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "AVGO": {
       "price": 397.98,
@@ -79,29 +91,35 @@
       "debt": 58.38,
       "shares": 4.784,
       "beta": 1.5,
-      "sbc": 7.57
+      "sbc": 7.57,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "TSM": {
       "price": 342.59,
       "prevClose": 348.03,
-      "fcf": 1042.59,
-      "revenue": 4944.82,
-      "cash": 4016.97,
-      "debt": 1069.74,
+      "fcf": 31.59,
+      "revenue": 149.82,
+      "cash": 121.71,
+      "debt": 32.41,
       "shares": 5.186,
       "beta": 1.24,
-      "sbc": 1.25
+      "sbc": 0.04,
+      "finCurrency": "TWD",
+      "fxToTradeCcy": 0.030299
     },
     "ASML": {
       "price": 1375.28,
       "prevClose": 1402.11,
-      "fcf": 10.37,
-      "revenue": 39.47,
-      "cash": 12.74,
-      "debt": 1.96,
+      "fcf": 11.03,
+      "revenue": 41.96,
+      "cash": 13.54,
+      "debt": 2.09,
       "shares": 0.385,
       "beta": 1.37,
-      "sbc": 0.2
+      "sbc": 0.22,
+      "finCurrency": "EUR",
+      "fxToTradeCcy": 1.062925
     },
     "AMD": {
       "price": 476.95,
@@ -112,7 +130,9 @@
       "debt": 9.21,
       "shares": 1.655,
       "beta": 2.57,
-      "sbc": 1.64
+      "sbc": 1.64,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "MU": {
       "price": 712.35,
@@ -123,7 +143,9 @@
       "debt": 4.74,
       "shares": 1.131,
       "beta": 2.46,
-      "sbc": 1.33
+      "sbc": 1.33,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "TSLA": {
       "price": 384.24,
@@ -134,7 +156,9 @@
       "debt": 16.44,
       "shares": 3.953,
       "beta": 1.71,
-      "sbc": 2.83
+      "sbc": 2.83,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "PLTR": {
       "price": 208.53,
@@ -143,9 +167,11 @@
       "revenue": 7.29,
       "cash": 10.56,
       "debt": 0.23,
-      "shares": 2.307,
+      "shares": 2.409,
       "beta": 1.64,
-      "sbc": 0.68
+      "sbc": 0.68,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "ORCL": {
       "price": 115.26,
@@ -156,7 +182,9 @@
       "debt": 187.85,
       "shares": 3.139,
       "beta": 1.81,
-      "sbc": 4.81
+      "sbc": 4.81,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "NFLX": {
       "price": 63.03,
@@ -167,7 +195,9 @@
       "debt": 17.53,
       "shares": 4.106,
       "beta": 1.59,
-      "sbc": 0.37
+      "sbc": 0.37,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "LLY": {
       "price": 1350.39,
@@ -178,7 +208,9 @@
       "debt": 49.5,
       "shares": 0.891,
       "beta": 0.4,
-      "sbc": 0.63
+      "sbc": 0.63,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "V": {
       "price": 446.89,
@@ -187,9 +219,11 @@
       "revenue": 45.9,
       "cash": 14.08,
       "debt": 22.95,
-      "shares": 1.723,
+      "shares": 1.864,
       "beta": 0.77,
-      "sbc": 0.93
+      "sbc": 0.93,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     },
     "COST": {
       "price": 1056.83,
@@ -200,7 +234,9 @@
       "debt": 8.5,
       "shares": 0.444,
       "beta": 0.82,
-      "sbc": 0.92
+      "sbc": 0.92,
+      "finCurrency": "USD",
+      "fxToTradeCcy": 1.0
     }
   }
 }
