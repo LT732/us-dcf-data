@@ -1,0 +1,206 @@
+{
+  "updatedAt": "2026-12-29",
+  "macro": {
+    "us10y": 5.06
+  },
+  "stocks": {
+    "NVDA": {
+      "price": 140.11,
+      "prevClose": 141.85,
+      "fcf": 77.34,
+      "revenue": 361.81,
+      "cash": 76.73,
+      "debt": 38.71,
+      "shares": 24.0,
+      "beta": 2.32,
+      "sbc": 6.39
+    },
+    "MSFT": {
+      "price": 461.84,
+      "prevClose": 463.73,
+      "fcf": 2.99,
+      "revenue": 346.44,
+      "cash": 64.51,
+      "debt": 133.93,
+      "shares": 7.426,
+      "beta": 1.06,
+      "sbc": 12.4
+    },
+    "GOOGL": {
+      "price": 285.55,
+      "prevClose": 290.16,
+      "fcf": -1.16,
+      "revenue": 471.1,
+      "cash": 265.1,
+      "debt": 150.33,
+      "shares": 5.888,
+      "beta": 1.2,
+      "sbc": 24.95
+    },
+    "AAPL": {
+      "price": 343.4,
+      "prevClose": 343.76,
+      "fcf": 105.66,
+      "revenue": 478.83,
+      "cash": 56.72,
+      "debt": 94.48,
+      "shares": 14.532,
+      "beta": 1.07,
+      "sbc": 13.79
+    },
+    "AMZN": {
+      "price": 273.99,
+      "prevClose": 274.04,
+      "fcf": -34.73,
+      "revenue": 797.46,
+      "cash": 114.23,
+      "debt": 304.84,
+      "shares": 10.813,
+      "beta": 1.46,
+      "sbc": 19.47
+    },
+    "META": {
+      "price": 722.07,
+      "prevClose": 729.11,
+      "fcf": 16.85,
+      "revenue": 241.61,
+      "cash": 82.45,
+      "debt": 114.84,
+      "shares": 2.214,
+      "beta": 1.26,
+      "sbc": 20.43
+    },
+    "AVGO": {
+      "price": 397.98,
+      "prevClose": 404.12,
+      "fcf": 33.23,
+      "revenue": 106.53,
+      "cash": 29.61,
+      "debt": 58.38,
+      "shares": 4.784,
+      "beta": 1.5,
+      "sbc": 7.57
+    },
+    "TSM": {
+      "price": 342.59,
+      "prevClose": 348.03,
+      "fcf": 1042.59,
+      "revenue": 4944.82,
+      "cash": 4016.97,
+      "debt": 1069.74,
+      "shares": 5.186,
+      "beta": 1.24,
+      "sbc": 1.25
+    },
+    "ASML": {
+      "price": 1375.28,
+      "prevClose": 1402.11,
+      "fcf": 10.37,
+      "revenue": 39.47,
+      "cash": 12.74,
+      "debt": 1.96,
+      "shares": 0.385,
+      "beta": 1.37,
+      "sbc": 0.2
+    },
+    "AMD": {
+      "price": 476.95,
+      "prevClose": 484.13,
+      "fcf": 7.36,
+      "revenue": 45.44,
+      "cash": 15.78,
+      "debt": 9.21,
+      "shares": 1.655,
+      "beta": 2.57,
+      "sbc": 1.64
+    },
+    "MU": {
+      "price": 712.35,
+      "prevClose": 746.26,
+      "fcf": 47.33,
+      "revenue": 183.16,
+      "cash": 74.91,
+      "debt": 4.74,
+      "shares": 1.131,
+      "beta": 2.46,
+      "sbc": 1.33
+    },
+    "TSLA": {
+      "price": 384.24,
+      "prevClose": 385.83,
+      "fcf": 5.21,
+      "revenue": 103.57,
+      "cash": 45.45,
+      "debt": 16.44,
+      "shares": 3.953,
+      "beta": 1.71,
+      "sbc": 2.83
+    },
+    "PLTR": {
+      "price": 208.53,
+      "prevClose": 206.82,
+      "fcf": 2.65,
+      "revenue": 7.29,
+      "cash": 10.56,
+      "debt": 0.23,
+      "shares": 2.307,
+      "beta": 1.64,
+      "sbc": 0.68
+    },
+    "ORCL": {
+      "price": 115.26,
+      "prevClose": 117.71,
+      "fcf": -53.86,
+      "revenue": 77.81,
+      "cash": 34.74,
+      "debt": 187.85,
+      "shares": 3.139,
+      "beta": 1.81,
+      "sbc": 4.81
+    },
+    "NFLX": {
+      "price": 63.03,
+      "prevClose": 64.6,
+      "fcf": 25.48,
+      "revenue": 49.73,
+      "cash": 8.22,
+      "debt": 17.53,
+      "shares": 4.106,
+      "beta": 1.59,
+      "sbc": 0.37
+    },
+    "LLY": {
+      "price": 1350.39,
+      "prevClose": 1346.24,
+      "fcf": 9.34,
+      "revenue": 86.46,
+      "cash": 4.89,
+      "debt": 49.5,
+      "shares": 0.891,
+      "beta": 0.4,
+      "sbc": 0.63
+    },
+    "V": {
+      "price": 446.89,
+      "prevClose": 447.08,
+      "fcf": 20.98,
+      "revenue": 45.9,
+      "cash": 14.08,
+      "debt": 22.95,
+      "shares": 1.723,
+      "beta": 0.77,
+      "sbc": 0.93
+    },
+    "COST": {
+      "price": 1056.83,
+      "prevClose": 1053.08,
+      "fcf": 19.72,
+      "revenue": 311.61,
+      "cash": 23.2,
+      "debt": 8.5,
+      "shares": 0.444,
+      "beta": 0.82,
+      "sbc": 0.92
+    }
+  }
+}
